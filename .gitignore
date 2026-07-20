@@ -1,0 +1,19 @@
+# Rust build output
+/target/
+**/target/
+
+# Lockfiles generated for this library and standalone examples
+/Cargo.lock
+/examples/*/Cargo.lock
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store

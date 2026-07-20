@@ -1,0 +1,16 @@
+[package]
+name = "embedded_openai_api"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "A transport-agnostic, no_std OpenAI API client for embedded Rust"
+
+[features]
+default = []
+std = ["embedded-io/std", "serde/std", "serde_json/std"]
+
+[dependencies]
+embedded-io = { version = "0.7.1", default-features = false }
+httparse = { version = "1.10.1", default-features = false }
+serde = { version = "1.0.228", default-features = false, features = ["alloc", "derive"] }
+serde_json = { version = "1.0.150", default-features = false, features = ["alloc"] }

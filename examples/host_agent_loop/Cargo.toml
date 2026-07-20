@@ -1,0 +1,11 @@
+[package]
+name = "host_agent_loop"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+embedded_openai_api = { path = "../..", features = ["std"] }
+embedded-io = { version = "0.7.1", features = ["std"] }
+rustls = "=0.21.12"
+webpki-roots = "=0.25.4"
